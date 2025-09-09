@@ -1,0 +1,9 @@
+timestamp,url,prediction
+2024-11-18T17:09:15.958046,http://example.com,1
+2024-11-18T17:09:15.958166,http://example-safe.com,0
+2024-12-18T17:15:32.067823,https://uis.ptithcm.edu.vn,0
+2024-12-18T17:15:57.731413,https://cdn.jsdelivr.net,1
+2024-12-18T17:16:19.850445,https://mmj5cd.top,1
+2024-12-18T17:16:33.034039,https://z3.cnzz.com,1
+2024-12-18T17:18:41.533637,https://uis.ptithcm.edu.vn,0
+2024-12-18T17:18:57.544234,https://www.wikipedia.org,1
